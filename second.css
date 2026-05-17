@@ -1,5 +1,12 @@
 
-
+@font-face {
+    font-family: 'Satoshi';
+    src: url(Satoshi-Regular.woff) format(woff);
+}
+@font-face {
+    font-family: 'Clash Display';
+    src: url(ClashDisplay-Regular.woff) format(woff);
+}
 
 *{
     margin: 0;
@@ -8,9 +15,10 @@
     font-family: 'Satoshi', sans-serif; 
     line-height: 100%;
 }
+html {
+  scroll-behavior: smooth;
+}
 
-
-/* Общие настройки */
 .container {
     max-width: 1280px;
     margin: 60px auto;
@@ -27,42 +35,38 @@
     align-items: center;
 }
 
-/* Верхняя панель */
+/* _______________________________________________Header________________________________________________ */
+
 .header-top {
-    justify-content: space-between; /* Расставляет поиск, лого и иконки по краям */
+    justify-content: space-between;
     padding: 20px 0;
 }
 
 .logo {
     font-size: 24px;
-    margin: 0;
+    margin: 3px;
     color: #22202E;
     font-family: 'Clash Display', sans-serif;
+    text-decoration: none;
 }
 
 .user-links a {
     margin-left: 16px;
     text-decoration: none;
 }
-
-/* Линия-разделитель (вместо картинки palka_v_header лучше использовать border или hr) */
 .line {
     border: none;
     border-top: 1px solid rgba(0, 0, 0, 0.1);
 }
-
-/* Навигация */
 .nav {
-    justify-content: center; /* Центрирует все ссылки */
-    gap: 44px;               /* Расстояние между ссылками */
+    justify-content: center;
+    gap: 44px;
     padding: 20px 0;
 }
-
 .nav a {
     text-decoration: none;
     color: #726E8D;
     font-size: 16px;
-    transition: 0.3s;
 }
 
 .nav a:hover {
@@ -70,37 +74,28 @@
 }
 
 
-
-Main */
-/* Внешние отступы всей секции сверху и снизу (как вы просили) */
+/* 
+                                                Main */
 .preview {
-    padding: 60px 0; /* 60px сверху и снизу отделяют баннер от меню и контента */
+    padding: 60px 0;
     box-sizing: border-box;
 }
-
-/* Главное фиолетовое поле баннера */
 .back_purple {
     display: flex;
     background-color: #2A254B;
     color: white;
-    min-height: 444px; /* Базовая высота блока на десктопе */
+    min-height: 444px;
     width: 100%;
 }
-
-/* Левая половина с контентом */
 .preview_info {
     width: 60%;
     display: flex;
     flex-direction: column;
-    justify-content: space-between; /* Расталкивает верхний блок и нижний текст к краям */
+    justify-content: space-between;
     align-items: flex-start;
-    
-    /* ИСПРАВЛЕНИЕ: Ровно 60px сверху и снизу, 80px по бокам */
     padding: 60px 80px; 
     box-sizing: border-box;
 }
-
-/* Верхняя часть (Заголовок + кнопка) */
 .preview_top {
     max-width: 513px;
     display: flex;
@@ -108,22 +103,16 @@ Main */
     align-items: flex-start;
     gap: 40px;
 }
-
-
-/* Заголовок h2 внутри контейнера */
 h2 {
     font-family: 'Clash Display', sans-serif;
     font-size: 32px;
     line-height: 140%;
-    font-weight: 400;
     margin: 0;
 }
-
-/* Кнопка */
 .View {
     background-color: rgba(249, 249, 249, 0.15);
     color: white;
-    border: none;
+    border:none;
     cursor: pointer;
     padding: 16px 32px;
     font-size: 16px;
@@ -134,21 +123,337 @@ h2 {
 .View:hover {
     background-color: rgba(249, 249, 249, 0.3);
 }
-
-/* ИСПРАВЛЕНИЕ: Точные размеры текстового контейнера из Figma */
+                /* 2 и 3 section */
 .preview_subtext {
-    max-width: 602px;      /* Жесткая ширина по макету */
-    min-height: 81px;      /* Высота контейнера по макету */
+    max-width: 602px;
+    min-height: 81px;
     font-size: 18px;
-    line-height: 150%;     /* Позволяет тексту идеально занять 81px высоты */
+    line-height: 150%;
     color: #F9F9F9;
     margin: 0;
     box-sizing: border-box;
 }
-
-/* Картинка */
 .chair_right {
     width: 40%;
     object-fit: cover;
     display: block;
+}
+h3 {
+    font-family: 'Clash Display', sans-serif;
+    line-height: 140%;
+    font-size: 24px;
+    color: #2A254B;
+}
+h4 {
+    font-family: 'Clash Display', sans-serif;
+    font-size: 20px;
+    line-height: 140%;
+    color: #2A254B;
+}
+.differents h3 {
+    text-align: center;
+    font-size: 24px;
+    color: #2A254B;
+    padding-top: 60px;
+    margin: 51px;
+    line-height: 140%;
+}
+.parts_differents {
+    display: flex;
+    justify-content: space-between;
+    gap: 91px;
+    flex-wrap: nowrap;
+    width: 100%;
+}
+.different_item {
+    flex: 1;
+    min-width: 0;
+}
+.different_item img {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.different_item h4 {
+    font-size: 20px;
+    color: #2A254B;
+    margin-bottom: 8px;
+    line-height: 140%;
+}
+
+.blue_text  {
+    font-size: 16px;
+    color: #2A254B;
+    line-height: 150%;
+}
+
+                    /* 4 секция */
+
+.new_ceramics {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 64px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;  
+}
+
+.ceramics-title {
+    font-family: 'Clash Display', sans-serif;
+    font-size: 32px;
+    color: #2A254B;
+}
+.ceramics-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.ceramics-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.ceramics-card img {
+    width: 100%;
+    height: 375px;
+    object-fit: cover;
+    display: block;
+}
+#large_sofa img {
+    width: 630px;
+}
+.ceramics-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.ceramics-btn {
+    align-self: center;
+    margin-top: 16px;
+    padding: 16px 32px;
+    background-color: #F9F9F9;
+    color: #2A254B;
+    border: none;
+    font-size: 16px;
+    line-height: 150%;
+    cursor: pointer;
+}
+.ceramics-btn:hover {
+    background-color: rgb(15, 144, 105);
+}
+            /* 5section */
+.Joining {
+    background-color: #f9f9f9;
+    padding: 60px 20px;
+}
+
+.Joining h1 {
+    color: #2A254B;
+    font-family: 'Clash Display', sans-serif;
+    font-size: 36px;
+    line-height: 140%;
+}
+.Joining p{
+    max-width: 470px    ;
+    margin: 16px auto 72px auto;
+}
+.join-form  {
+    display: flex;
+    justify-content: center;
+    max-width: 472px ;
+    margin: 0 auto;
+}
+.join-input {
+    background-color: #F9F9F9;
+    border: none;
+    padding: 16px 24px;
+    font-size: 14px;
+    flex-grow: 1;
+    color:#2A254B ;
+}
+.join-input::placeholder {
+    opacity: 0.4;
+}
+.join-button {
+    background-color: #2a254b;
+    color: #ffffff;
+    border: none;
+    padding: 16px 32px;
+    font-size: 14px;
+    cursor: pointer;
+}
+.join-button:hover{
+    background-color:#1e1a37;
+}
+.container-join {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+    background-color: #FFFFFF;
+    text-align: center;
+    margin: 0 auto;
+    padding: 65px 40px;
+}
+
+/* 6section
+                */
+
+.History{
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+
+.content_history{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    align-items: flex-start;
+    padding: 72px 100px 72px 84px; 
+    box-sizing: border-box;
+
+}
+.history-text{
+    max-width: 536px;
+}
+.blue-history{
+    font-size: 16px;
+    line-height: 100%;
+    color: #505977;
+    margin: 0;
+    white-space: pre-line;
+}
+
+.history-tit{
+    font-family: 'Clash Display', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 140%;
+    color: #2A254B;
+}
+.sofa {
+    flex: 1;
+    width: 50%;
+    object-fit: cover;
+    min-height: 600px;
+}
+
+.button_get  {
+    font-size: 16px;
+    padding: 16px 32px;
+    background-color: #F9F9F9;
+    color: #2A254B;
+    border: none;
+    cursor: pointer;
+}
+.button_get:hover {
+    background-color: rgb(15, 144, 105);
+}
+
+/* FOOTER */
+.footer {
+    background-color: #2A254B;
+    color: #FFFFFF;
+    font-family: sans-serif;
+    padding: 60px 20px 20px 20px;
+}
+
+.foot-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.foot-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding-bottom: 40px;
+}
+.foot-col {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.foot_clash {
+    font-size: 16px;
+    font-family: 'Clash Display', sans-serif;
+}
+
+.foot-col a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.foot-col a:hover {
+    opacity: 0.7;
+}
+.form-col {
+    max-width: 450px;
+    width: 100%;
+}
+
+.form-col form {
+    display: flex;
+    margin-top: 4px;
+}
+
+.form-col input {
+    flex-grow: 1;
+    background: rgba(255, 255, 255, 0.15);
+    border: none;
+    padding: 14px 20px;
+    color: #FFFFFF;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-col input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.form-col button {
+    background: #FFFFFF;
+    color: #2A254B;
+    border: none;
+    padding: 14px 28px;
+    font-size: 14px;
+    cursor: pointer;
+}
+.foot-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.foot-bottom p {
+    font-size: 14px;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+
+}
+.social-links img {
+    display: block;
+    width: 24px;
+    height: 24px;
+}
+.footer-btn:hover {
+    background-color:rgba(124, 71, 180, 0.964);
 }
